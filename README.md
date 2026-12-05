@@ -10,7 +10,7 @@ Formado em Tecnologia da Informação, em transição para **automação e IA**.
 - 💼 Foco em trabalho remoto com tecnologia.
 - 📍 São Paulo, Brasil.
 
-##  skills
+##  Tecs
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
 ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs)
