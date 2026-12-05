@@ -25,7 +25,7 @@ Formado em Tecnologia da Informação, em transição para **automação e IA**.
 
 **IA e automação**
 
-![Claude](https://img.shields.io/badge/Claude%20Code-333333?logo=claudecode&logoColor=white?style=flat)
+![Claude](https://img.shields.io/badge/Claude%20IA-333333?logo=claude&logoColor=white?style=flat)
 
 **DevOps**
 
