@@ -1,6 +1,6 @@
 # Olá, eu sou o Guilherme Corcelli 👋
 
-Formado em Tecnologia da Informação, em transição para **automação e IA**. Construo projetos de portfólio com Node.js, JavaScript e Supabase, com foco em trabalho remoto com tecnologia.
+Formado em Tecnologia da Informação, em transição para **automação e IA**. Construo projetos de portfólio com Node.js, JavaScript e Supabase.
 
 ## Sobre mim
 
@@ -10,21 +10,7 @@ Formado em Tecnologia da Informação, em transição para **automação e IA**.
 - 💼 Foco em trabalho remoto com tecnologia.
 - 📍 São Paulo, Brasil.
 
-## Projetos em destaque
-
-| Projeto | O que é | Tecnologias |
-| --- | --- | --- |
-| [CRM System](https://github.com/Corcelliz/crm-system) | CRM com login no servidor, funil de vendas, área do colaborador e área do administrador (usuários e auditoria). | Node.js · Express · SQLite |
-| [tokenEye](https://github.com/Corcelliz/tokenEye) | App desktop que mostra ao vivo o consumo de tokens do Claude, lendo só metadados dos logs locais. | Electron · JavaScript |
-| [Supatasks](https://github.com/Corcelliz/supatasks) | Lista de tarefas com Supabase (Auth, Postgres e RLS), com acesso só para um administrador. | Supabase · PostgreSQL |
-| [whatsapp-bot](https://github.com/Corcelliz/whatsapp-bot) | Chatbot de WhatsApp que responde com o Google Gemini (camada gratuita), rodando localmente. | Node.js · Baileys · Gemini |
-| [Portfólio](https://github.com/Corcelliz/corcelli-dev) | Meu site pessoal, em HTML, CSS e JavaScript puros, hospedado na Vercel. | HTML · CSS · JavaScript |
-
-Todos têm testes automatizados e CI no GitHub Actions.
-
-## Minhas skills
-
-**Aplicações e dados**
+##  skills
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
 ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs)
@@ -39,10 +25,9 @@ Todos têm testes automatizados e CI no GitHub Actions.
 
 **IA e automação**
 
-![Google Gemini](https://img.shields.io/badge/-Google%20Gemini-333333?style=flat&logo=googlegemini)
 ![Claude](https://img.shields.io/badge/Claude%20Code-333333?logo=claudecode&logoColor=white?style=flat)
 
-**DevOps e qualidade**
+**DevOps**
 
 ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
 ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
