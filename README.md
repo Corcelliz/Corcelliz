@@ -10,31 +10,17 @@ Formado em Tecnologia da Informação, em transição para **automação e IA**.
 - 💼 Foco em trabalho remoto com tecnologia.
 - 📍 São Paulo, Brasil.
 
-##  Tecs
+### Tecs
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=nodedotjs)
-![Express](https://img.shields.io/badge/-Express-333333?style=flat&logo=express)
-![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=css)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-333333?style=flat&logo=bootstrap)
-![Electron](https://img.shields.io/badge/-Electron-333333?style=flat&logo=electron)
-![SQLite](https://img.shields.io/badge/-SQLite-333333?style=flat&logo=sqlite)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
-![Supabase](https://img.shields.io/badge/-Supabase-333333?style=flat&logo=supabase)
+![Tecs](https://skillicons.dev/icons?i=js,nodejs,express,html,css,bootstrap,electron,sqlite,postgres,supabase&theme=dark)
 
-**IA e automação**
+#### IA e automação
 
-![Claude](https://img.shields.io/badge/Claude%20IA-333333?logo=claude&logoColor=white?style=flat)
+![Claude](https://go-skill-icons.vercel.app/api/icons?i=claude&theme=dark)
 
-**DevOps**
+#### DevOps
 
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-333333?style=flat&logo=githubactions)
-![ESLint](https://img.shields.io/badge/-ESLint-333333?style=flat&logo=eslint)
-![Prettier](https://img.shields.io/badge/-Prettier-333333?style=flat&logo=prettier)
-![Vercel](https://img.shields.io/badge/-Vercel-333333?style=flat&logo=vercel)
+![DevOps](https://go-skill-icons.vercel.app/api/icons?i=git,github,githubactions,vercel,eslint,prettier&theme=dark)
 
 ## Onde me encontrar
 
