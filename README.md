@@ -1,6 +1,5 @@
 # Olá, eu sou o Guilherme Corcelli 👋
 
-Formado em Tecnologia da Informação, em transição para **automação e IA**. Construo projetos de portfólio com Node.js, JavaScript e Supabase.
 
 ## Sobre mim
 
